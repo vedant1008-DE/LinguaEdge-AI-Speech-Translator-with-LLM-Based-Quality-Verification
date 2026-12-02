@@ -1,1 +1,20 @@
-# LinguaEdge-AI-Speech-Translator-with-LLM-Based-Quality-Verification
+🌐 LinguaEdge: Offline Edge-AI Speech Translator with LLM-Based Quality Verification
+LinguaEdge is a client-side Edge-AI speech translation system engineered for zero-cloud, mission-critical, and low-connectivity environments (emergency triage, disaster relief, defense, aviation, and high-security embassies). It pairs in-browser neural speech translation with an autonomous LLM-Based Quality Verification (LQV) Inspector that flags mistranslations, inverted polarities, numerical discrepancies, and hallucinations before speech synthesis.
+
+🧭 Complete 10-Section Navigation Structure
+Overview Dashboard: Status and performance summary, 4 main capability cards (Offline Ready, Translation, Quality Verification, Edge Processing), Quick Translation cockpit (e.g. English 
+→
+ Hindi), and live KPI ribbon (Latency ms, Quality Score %, Network 0 KB, Peak RAM MB).
+Translate Speech: Start, pause, resume, and stop recording; animated canvas waveform; microphone permission handling; recording timer; audio VU meter; ambient noise warning; recording playback; editable recognized text; audio upload (.wav, .mp3, .ogg, .m4a); native-script output; Text-to-Speech playback with voice selection, volume, and WAV audio download.
+Quality Inspector (Signature Feature): Estimated 0–100 quality score with calculation explanation (distinct from benchmark BLEU); meaning preservation check; error and omission detector (negations, numbers, dosages, mistranslations); suggested corrections with Accept or Reject actions; side-by-side comparison; and verification confidence badges.
+Conversation Mode: Two-way duplex walkie-talkie mode for face-to-face cross-language dialogue, switchable speaker directions, and live progressive subtitles.
+History & File Management: Saved sessions with timestamps, search and filters by language/grade/favorites, session renaming, favoriting, deletion confirmation, and multi-format exports (TXT, CSV, JSON, Printable Bilingual Transcripts).
+Performance Analytics: Academic project evaluation dashboard with latency by language pair, processing time per pipeline stage, quality before vs after verification, memory profile, BLEU reference benchmark evaluation, and test methodology report.
+Edge & Models: Installed model package manager (Whisper-Tiny Edge, MarianMT INT4, Qwen2.5-Edge-0.5B, Piper VITS TTS, NLLB-600M), local storage quota tracking, WebGPU / CPU thread diagnostics, and strict on-device privacy guarantee.
+Custom Glossary: Preferred terminology manager to enforce exact translations for medical dosages, pharmaceutical drugs, equipment IDs, and safety commands.
+Benchmark Suite: Repeatable test runner across standardized clinical emergency test vectors comparing INT4 Turbo vs FP16 Deep Quality profiles with exportable benchmark reports.
+Settings & Personalization: Language defaults, auto-detect language, microphone and audio volume gains, strictness levels, quantization profiles, privacy retention toggles, accessibility font sizes (Regular / Large / Extra Large), and theme profiles (Dark Cyber-Edge, OLED Black, Light Clean).
+Deployed: https://lingua-edge-ai-speech-translator-wi.vercel.app/
+
+📄 License & Attribution
+© 2026 Anshul Bhilare. All rights reserved. Licensed under the MIT License.
